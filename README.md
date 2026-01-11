@@ -232,3 +232,4 @@ This chart includes the following dependencies with their respective licenses:
 # kiskush
 # kk
 # kk
+# kk
